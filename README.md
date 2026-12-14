@@ -77,3 +77,12 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+## How to run this project
+
+1. Make a virtual environment: `python -m venv .venv`
+2. Switch it on. Windows: `.venv\Scripts\activate`. Mac: `source .venv/bin/activate`
+3. Install: `pip install -r requirements.txt`
+4. Start the app: `uvicorn main:app --reload`
+5. Open http://localhost:8000/docs to try the API.
+6. Run the tests: `pytest`
